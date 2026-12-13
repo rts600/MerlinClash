@@ -19,7 +19,7 @@
 - MCLite_ARMv7l_v1.3R1长期稳定版 ⭐⭐⭐⭐⭐
 - MCLite_ARM32_v3.1长期稳定版 ⭐⭐⭐⭐ (ARM32不再公开发布，如有需要加入群组后索取)
 
-- MCLite_ARM64_v3.2Plus ⭐⭐⭐⭐🌟
+- MCLite_ARM64_v3.2.1Plus ⭐⭐⭐⭐🌟
   - 升级: 使用定制版Mihomo内核
   - 新功能: 开启/关闭 DNS覆写
   - 新功能: MCLite一键订阅
